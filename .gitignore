@@ -1,0 +1,16 @@
+/node_modules
+.env
+.env.local
+.DS_Store
+
+# Cursor / editor (not part of the project)
+.cursor/
+.cursorrules
+.cursorignore
+.vscode/
+
+# Local scripts or agent artifacts
+scripts/
+push-after-new-repo.ps1
+agent-tools/
+assets/
